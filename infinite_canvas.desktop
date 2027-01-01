@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=infinite_canvas
+X-Python-2-Compatible=false
+Name=Infinite Canvas 2
+Comment=Paint outside the canvas, without limits and with any brush

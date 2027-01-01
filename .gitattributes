@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.gif binary
+*.mp4 binary
+# Keeps the videos out of "Download ZIP", so the plugin stays a small download.
+media/ export-ignore
